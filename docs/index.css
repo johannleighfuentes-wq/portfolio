@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eeeeee, #cfcfcf);
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* DECORATIVE BACKGROUND */
+body::before,
+body::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+body::before {
+    width: 300px;
+    height: 300px;
+    background: rgba(0, 0, 0, 0.06);
+    top: -60px;
+    left: -60px;
+}
+
+body::after {
+    width: 400px;
+    height: 400px;
+    background: rgba(0, 0, 0, 0.04);
+    bottom: -100px;
+    right: -100px;
+}
+
+/* HEADINGS */
+h1 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    font-size: 3rem;
+    color: #444;
+    margin: 30px 0 15px;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    text-align: center;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+/* PROFILE IMAGE */
+img {
+    display: block;
+    margin: 0 auto 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #888;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* SAME BOX DESIGN FOR ALL SECTIONS */
+.info,
+.about,
+.hobby,
+.family {
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+    background: rgba(245, 245, 245, 0.95);
+    border-left: 8px solid #888;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.info:hover,
+.about:hover,
+.hobby:hover,
+.family:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* TEXT */
+p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: justify;
+    color: #444;
+}
+
+ul,
+ol {
+    padding-left: 25px;
+}
+
+li {
+    margin: 8px 0;
+    font-size: 1.05rem;
+    color: #555;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    background: #444;
+    color: #f5f5f5;
+}
